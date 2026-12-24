@@ -36,6 +36,7 @@ h1{font-size:clamp(54px,5.4vw,78px);letter-spacing:-.045em}
 .role{font-size:21px;font-weight:500;margin:4px 0 18px;letter-spacing:-.3px}
 .role a{font-weight:650}
 .intro p{max-width:604px;margin:0 0 26px}
+.intro .education{color:var(--muted);font-size:15px;margin:-10px 0 22px}
 .portrait{justify-self:center;margin-left:12%;width:min(268px,78%);aspect-ratio:1;border-radius:50%;border:7px solid white;box-shadow:0 9px 32px #123e4626,0 0 0 1px #23797620}
 .links{gap:12px}
 .links a{font-size:14px;font-weight:550;gap:8px;border:1px solid #79abae88;padding:9px 16px;border-radius:7px;background:var(--btn);color:var(--ink)}
