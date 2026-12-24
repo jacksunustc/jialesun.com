@@ -14,7 +14,16 @@ header{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px so
 nav{gap:34px;font-size:15px;font-weight:500}
 nav a{color:var(--body);position:relative}
 nav a.active,nav a:hover,.paper:hover h3{color:var(--accent)}
-nav a.active:after{content:"";position:absolute;inset:auto 0 -8px;height:2px;background:var(--accent)}
+nav > a.active:after,.research-menu:has(.active) summary:after{content:"";position:absolute;inset:auto 0 -8px;height:2px;background:var(--accent)}
+.research-menu{position:relative}
+.research-menu summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:9px;position:relative}
+.research-menu summary::-webkit-details-marker{display:none}
+.research-menu summary:before{content:"";order:1;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.research-menu[open] summary:before{transform:translateY(2px) rotate(225deg)}
+.research-menu:has(.active) summary,.research-menu summary:hover,.research-menu[open] summary{color:var(--accent)}
+.submenu{position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%);min-width:166px;padding:5px;background:var(--bg);border:1px solid var(--line);border-radius:9px;box-shadow:0 6px 22px #14293818}
+.submenu a{display:block;padding:10px 14px;border-radius:5px}
+.submenu a:hover,.submenu a:focus-visible,.submenu a.active{background:var(--wash)}
 button{cursor:pointer;background:none;color:var(--ink);border:none;padding:8px;display:grid;place-items:center;margin-left:29px}
 button:hover{color:var(--accent)}
 .sun,[data-theme=dark] .moon,.full :is(.hero,#research,#contact){display:none}
