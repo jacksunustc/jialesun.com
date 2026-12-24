@@ -43,7 +43,7 @@ h1{font-size:clamp(54px,5.4vw,78px);letter-spacing:-.045em}
 .links svg{color:var(--accent);width:18px}
 .links a:hover{border-color:var(--accent);color:var(--accent)}
 nav a:hover,.links a:hover,.paper:hover,.brand:hover{text-decoration:none}
-.papers,#contact,#research{padding:48px 0}
+.papers,#notes,#contact,#research{padding:48px 0}
 .heading,footer div{justify-content:space-between}
 .heading{margin-bottom:7px}
 h2{font-size:36px;letter-spacing:-1.1px}
@@ -72,7 +72,7 @@ footer{padding:22px 0;border-top:1px solid var(--line)}
 h1{font-size:46px}.role{font-size:17px;line-height:1.4;margin:6px 0 14px}
 body{font-size:16px}.links{justify-content:center;flex-wrap:wrap}.links a{font-size:13px;gap:5px;padding:8px}.links svg{width:16px}
 h2{font-size:29px}.heading{flex-wrap:wrap;gap:10px}#all{font-size:14px}
-.papers,#contact,#research{padding:32px 0}
+.papers,#notes,#contact,#research{padding:32px 0}
 .paper{display:grid;grid-template-columns:1fr auto;gap:12px;padding:21px 0;align-items:start}
 h3{font-size:19px}.authors,footer{font-size:14px}
 }
@@ -81,3 +81,9 @@ h3{font-size:19px}.authors,footer{font-size:14px}
 .credit{font-size:14px;color:var(--muted)}
 sup{font-size:.85em;line-height:0;font-weight:700;color:var(--accent);vertical-align:.28em}
 .paper>div{max-width:940px}
+
+#notes{min-height:calc(100svh - var(--top) - 70px)}
+#notes h1{font-size:clamp(32px,5vw,46px)}
+#notes article{max-width:70ch;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+#notes time,#notes .empty{font-size:15px;color:var(--muted)}
+#notes:has(article) .empty{display:none}

@@ -8,3 +8,16 @@ Open index.html in a browser. No build step or server is required.
 - The publications are a manually curated snapshot of Google Scholar with abbreviated author lists. They do not update automatically.
 
 The layout adapts [Spencer Bryngelson’s academic website template](https://sbryngelson.github.io/academic-website-template/) as a static site. LICENSE is the upstream template license.
+
+## Writing notes
+
+Add each note directly below the Notes heading in index.html, newest first.
+The empty message disappears automatically when the first article is added.
+
+```html
+<article>
+  <time datetime="YYYY-MM-DD">Day Month Year</time>
+  <h2>Note title</h2>
+  <p>First paragraph.</p>
+</article>
+```

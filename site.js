@@ -56,7 +56,10 @@ function route() {
   menu.open = false;
   const hash = location.hash || '#home';
   const full = hash === '#publications';
-  document.body.classList.toggle('full',full);
+  const notes = hash === '#notes';
+  document.body.classList.toggle('full',full || notes);
+  $('.papers').hidden = notes;
+  $('#notes').hidden = !notes;
   $('.heading h2').textContent = full ? 'Publications' : 'Selected publications';
   $('#all').innerHTML = (full ? 'Google Scholar' : 'View all publications')+' <svg><use href="#arrow"/></svg>';
   $('#all').href = full ? $('.links a:nth-child(2)').href : '#publications';
@@ -64,7 +67,7 @@ function route() {
   search.value = '';
   document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash===hash));
   render();
-  if (full || hash==='#home') window.scrollTo(0,0);
+  if (full || notes || hash==='#home') window.scrollTo(0,0);
   else document.getElementById(hash.slice(1))?.scrollIntoView();
 }
 search.oninput = render;
