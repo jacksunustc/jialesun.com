@@ -52,10 +52,25 @@ function render() {
     <svg><use href="#arrow"/></svg></a>`;
   }).join('') || '<p>No matching publications.</p>';
 }
+async function updateVideo() {
+  const link = $('#guitar-video');
+  try {
+    const response = await fetch('https://raw.githubusercontent.com/jacksunustc/jialesun.com/youtube-latest/latest.json');
+    if (!response.ok) return;
+    const {id, title} = await response.json();
+    if (!/^[A-Za-z0-9_-]{11}$/.test(id) || typeof title !== 'string' || !title.trim()) return;
+    link.href = 'https://www.youtube.com/watch?v=' + id;
+    link.querySelector('span').textContent = 'Latest: ' + title;
+  } catch {
+    // Keep the channel uploads link if metadata is unavailable.
+  }
+}
+
 function route() {
   menu.open = false;
   const hash = location.hash || '#home';
   const full = hash === '#publications';
+  if (hash === '#hobbies') updateVideo();
   const standalone = hash === '#notes' || hash === '#hobbies';
   document.body.classList.toggle('full',full || standalone);
   $('.papers').hidden = standalone;

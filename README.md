@@ -25,3 +25,8 @@ The empty message disappears automatically when the first article is added.
 ## Hobbies
 
 Add an `<article>` with a heading and paragraph for each hobby below the Hobbies heading in index.html.
+
+The Hobbies page loads the latest public PigYue upload from the
+`youtube-latest` branch. GitHub Actions checks YouTube hourly and updates
+only that branch. A failed refresh leaves the last successful result intact.
+To refresh manually, run “Refresh latest YouTube video” under Actions.
