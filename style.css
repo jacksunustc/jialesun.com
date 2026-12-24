@@ -88,3 +88,5 @@ sup{font-size:.85em;line-height:0;font-weight:700;color:var(--accent);vertical-a
 .standalone time,.standalone .empty{font-size:15px;color:var(--muted)}
 .standalone:has(article) .empty{display:none}
 @media(max-width:360px){nav{font-size:13px}.research-menu summary{gap:5px}}
+#guitar-video{display:inline-flex;gap:8px;align-items:center;font-weight:550}
+#guitar-video svg{transform:rotate(-45deg)}

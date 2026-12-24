@@ -24,4 +24,4 @@ The empty message disappears automatically when the first article is added.
 
 ## Hobbies
 
-Add an `<article>` with a heading and paragraph for each hobby below the Hobbies heading in index.html. The placeholder disappears automatically.
+Add an `<article>` with a heading and paragraph for each hobby below the Hobbies heading in index.html.
