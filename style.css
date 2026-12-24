@@ -60,6 +60,11 @@ input{width:100%;margin:22px 0 5px;border:1px solid var(--line);padding:12px;bor
 #research{background:var(--wash)}
 .topics{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:25px}
 .topics p{font-size:16px}
+.topics h3{text-wrap:balance}
+@media(min-width:901px){
+.topics article{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0}
+.topics p{margin-top:9px}
+}
 footer{padding:22px 0;border-top:1px solid var(--line)}
 @media(max-width:900px){
 .links a{padding:8px 10px}.links{gap:7px}.intro{grid-template-columns:65% 35%}.role{font-size:18px}.topics{display:block}nav{gap:20px}
